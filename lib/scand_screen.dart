@@ -92,7 +92,7 @@ class _ScandScreenState extends State<ScandScreen> {
                             ),
                             
                           ),
-                          Container(height: 2,color: Colors.black,),
+                          // Container(height: 2,color: Colors.black,),
                           Expanded(
                             child: Row(
                               children: [
