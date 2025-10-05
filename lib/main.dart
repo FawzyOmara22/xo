@@ -11,7 +11,7 @@ class xoGame extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
+    
       routes: {
         FirstScreen.routeName:(_)=>FirstScreen(),
         ScandScreen.routeName:(_)=>ScandScreen(),
